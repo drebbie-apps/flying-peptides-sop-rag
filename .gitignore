@@ -8,6 +8,7 @@
 !/build_master_list.py
 !/check_attribution.py
 !/requirements.txt
+!/requirements-lock.txt
 !/rag/
 !/eval/
 !/SOPs/
